@@ -35,3 +35,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create "apk-${{ github.run_number }}" app/build/outputs/apk/debug/app-debug.apk --title "APK ${{ github.run_number }}" --notes "Build otomatis"
+#cobalagi
